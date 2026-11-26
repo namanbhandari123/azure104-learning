@@ -1,9 +1,9 @@
 Welcome to my learning journal for the **Microsoft Azure Administrator (AZ-104)** certification. This repo documents my hands-on labs, PowerShell scripts, notes, and key takeaways as I prepare for the exam.
 
-## 🎯 Goals
-- Master core Azure services and administration
+## 🎯 Goals Completed 
+- Mastered core Azure services and administration
 - Build practical skills in resource management, networking, and monitoring
-- Pass the AZ-104 exam and secure a cloud engineering role in the UK
+- Passed AZ-104 Azure Administrator with 850/100 scre
 
 ## 📚 Topics Covered
 - Identity and Access Management
@@ -18,8 +18,9 @@ Welcome to my learning journal for the **Microsoft Azure Administrator (AZ-104)*
 - PowerShell
 - Azure CLI
 - GitHub for documentation
+- Bicep
 
 ## 📌 Status
-✅ Modules 1–3 complete  
-🔄 Currently working on Virtual Networking  
-📅 Target exam date: Sept 29
+✅ Modules Completed  
+🔄 Currently studying Az-700  
+
